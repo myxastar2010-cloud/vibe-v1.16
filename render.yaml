@@ -1,0 +1,13 @@
+# Render Blueprint — автоматически создаёт правильный Web Service (Node).
+# Использование: на Render нажмите New + → Blueprint → выберите этот репозиторий → Apply.
+services:
+  - type: web
+    name: vibe
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "22.11.0"
